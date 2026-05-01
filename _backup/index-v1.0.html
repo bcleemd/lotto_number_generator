@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>한국 로또 번호 추천</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="summary-panel" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Korea Lotto 6/45</p>
+          <h1 id="page-title">로또 번호 추천</h1>
+          <p class="summary-text">동행복권 당첨 이력을 기반으로 두 가지 파이썬 예측 방법이 각각 5개 조합을 제안합니다.</p>
+        </div>
+        <div class="latest-card" aria-live="polite">
+          <span class="label">최근 반영 회차</span>
+          <strong id="latest-round">-</strong>
+          <div class="ball-row" id="latest-numbers"></div>
+          <span class="meta" id="generated-at">데이터 로딩 중</span>
+          <span class="freshness" id="freshness"></span>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="데이터 요약">
+        <article>
+          <span class="label">분석 회차</span>
+          <strong id="draw-count">-</strong>
+        </article>
+        <article>
+          <span class="label">상위 빈도 번호</span>
+          <div class="compact-balls" id="hot-numbers"></div>
+        </article>
+      </section>
+
+      <section class="methods-grid" id="methods" aria-label="추천 번호"></section>
+
+      <section class="history-section" aria-labelledby="history-title">
+        <div class="section-heading">
+          <h2 id="history-title">최근 당첨 이력</h2>
+          <span class="label">최근 8회차</span>
+        </div>
+        <div class="history-list" id="recent-draws"></div>
+      </section>
+
+      <p class="notice">이 앱은 과거 데이터를 분석해 조합을 생성하는 참고 도구이며, 당첨을 보장하지 않습니다.</p>
+    </main>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
